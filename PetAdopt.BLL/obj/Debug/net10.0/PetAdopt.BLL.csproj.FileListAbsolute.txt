@@ -1,0 +1,15 @@
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\bin\Debug\net10.0\PetAdopt.BLL.deps.json
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\bin\Debug\net10.0\PetAdopt.BLL.dll
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\bin\Debug\net10.0\PetAdopt.BLL.pdb
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\bin\Debug\net10.0\PetAdopt.DAL.dll
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\bin\Debug\net10.0\PetAdopt.DAL.pdb
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.csproj.AssemblyReference.cache
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.AssemblyInfoInputs.cache
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.AssemblyInfo.cs
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.csproj.CoreCompileInputs.cache
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.461DCB27.Up2Date
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.dll
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\refint\PetAdopt.BLL.dll
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\PetAdopt.BLL.pdb
+E:\Back End\Tasks\PetAdopt\PetAdopt.BLL\obj\Debug\net10.0\ref\PetAdopt.BLL.dll
